@@ -1,0 +1,15 @@
+requests==2.32.5
+curl-cffi==0.13.0
+selenium==4.35.0
+seleniumbase==4.41.12
+pandas==2.3.3
+html5lib==1.1
+dateparser==1.2.2
+SQLAlchemy==2.0.43
+beautifulsoup4==4.14.2
+lxml==6.0.2
+url-normalize==2.2.1
+tldextract === 5.3.0
+phonenumbers == 9.0.16
+aiohttp == 3.13.1
+psycopg2 == 2.9.11
